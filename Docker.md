@@ -1,6 +1,6 @@
 ## How to use Docker 
-* run $ docker build -t orangehrm/orangehrm:4.3.5 .
-* run $ docker run -d --name ohrm-435 orangehrm/orangehrm:4.3.5
+* Build docker image ```docker build -t orangehrm/orangehrm:4.3.5 .```
+* Run docker image ```docker run -d --name ohrm-435 orangehrm/orangehrm:4.3.5```
 * run $ docker inspect ohrm-435 | grep IPAddress and copy IPAddress
 * Access OrangeHRM through browser using above IPAddress with 80 port
 * If got installer UI, run DB container
