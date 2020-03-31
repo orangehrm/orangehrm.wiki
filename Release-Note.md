@@ -22,7 +22,7 @@
 * 502 bad request error occurs when the user tries to login or access any page after installing paid plugins in PHP 73, MariaDB 104 environments
 * Incorrect error message shows as "Invalid Credentials" in the LDAP configuration screen when the addon is expired
 
-### Enviornment Compatability
+<b> Enviornment Compatability </b>
 * Compatibility with PHP 7.3.15
 * Compatibility with MariaDB 10.4.12
 * Compatibility with MySQL 5.7.29
