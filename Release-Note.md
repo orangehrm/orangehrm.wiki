@@ -1,4 +1,25 @@
 ## OrangeRHM Version 4.3.4
+**Release Date: 2020-03-27, Planned: 2020-03-31** <br>
+**Release URL: https://sourceforge.net/projects/orangehrm/files/stable/4.3.5/**
+
+### Bug Fixes
+* Error updgrading from 3.1.1 to 4.3.4 <b> git Issue #595 </b>
+* Spanish accent marks for employee names are missing when view in the employee details and Employee Name filter keeps loading in the 4.3.4 upgraded instance  <b> git Issue #489 </b>
+* Emails are not sending when configured with "Sendmail" <b> git Issue #604 </b>
+* Error thrown when installing in windows machine due to directory path issue <b> git Issue #607 </b>
+* Quick start guide links are not working<b> git Issue #602 </b>
+* docker file updated to support OrangeHRM latest version <b> git Issue #601 & #407 </b>
+* REST API bug in LeaveEntitlementAPI -> validateLeavePeriods() <b> git Issue #599 </b>
+* REST API get leave entitlement forces optional parameter <b> git Issue #549 </b>
+* Can not login if the system configured with french language. Username and Password fields are not typable. <b> Reported in OrangeHRM Forum </b>
+* Login to the system through google alternative login, user redirects to an internal error page in the middle and redirected to "My Info" page upon refreshing the page 
+* Installing paid plugins from php 7.0, System downloads the php 7.1 encrypted plugin which is not compatible with the PHP 7.0. Unable to install the plugin.
+
+
+
+
+
+## OrangeRHM Version 4.3.4
 **Release Date: 2019-11-01, Planned: 2019-10-31** <br>
 **Release URL: https://sourceforge.net/projects/orangehrm/files/stable/4.3.4/**
 
