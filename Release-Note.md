@@ -17,6 +17,15 @@
 * Social media authentication provider type "Google+" should be renamed as "Google"
 * Chrome does not allow the user to choose an email address when login to OS using google authentication if the user is already logged into an email address which is not included in OS application.
 * When terminated employee/ disabled user login to the system using Google authentication, he is redirected to the page with a "Credentials Required" instead of showing the message in the login panel
+* User cannot be logged into the OS system if user reset the email password while login to the OS via google authentication
+* Google authentication login error message should be updated
+* 502 bad request error occurs when the user tries to login or access any page after installing paid plugins in PHP 73, MariaDB 104 environments
+* Incorrect error message shows as "Invalid Credentials" in the LDAP configuration screen when the addon is expired
+
+### Enviornment Compatability
+* Compatibility with PHP 7.3.15
+* Compatibility with MariaDB 10.4.12
+* Compatibility with MySQL 5.7.29
 
 ## OrangeRHM Version 4.3.4
 **Release Date: 2019-11-01, Planned: 2019-10-31** <br>
