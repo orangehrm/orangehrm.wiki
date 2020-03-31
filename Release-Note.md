@@ -12,12 +12,11 @@
 * REST API bug in LeaveEntitlementAPI -> validateLeavePeriods() <b> git Issue #599 </b>
 * REST API get leave entitlement forces optional parameter <b> git Issue #549 </b>
 * Can not login if the system configured with french language. Username and Password fields are not typable. <b> Reported in OrangeHRM Forum </b>
-* Login to the system through google alternative login, user redirects to an internal error page in the middle and redirected to "My Info" page upon refreshing the page 
 * Installing paid plugins from php 7.0, System downloads the php 7.1 encrypted plugin which is not compatible with the PHP 7.0. Unable to install the plugin.
-
-
-
-
+* log in to the system through google alternative login, user redirects to an internal error page in the middle and redirected to "My Info" page upon refreshing the page 
+* Social media authentication provider type "Google+" should be renamed as "Google"
+* Chrome does not allow the user to choose an email address when login to OS using google authentication if the user is already logged into an email address which is not included in OS application.
+* When terminated employee/ disabled user login to the system using Google authentication, he is redirected to the page with a "Credentials Required" instead of showing the message in the login panel
 
 ## OrangeRHM Version 4.3.4
 **Release Date: 2019-11-01, Planned: 2019-10-31** <br>
