@@ -1,6 +1,6 @@
 ## OrangeRHM Version 4.4
 **Release Date: , Planned: 2020-05-31** <br>
-**Release URL: **
+**Release URL:**
 
 ### New Feature
 Engage with your organization colleagues through “<b> BUZZ  </b>”. 
