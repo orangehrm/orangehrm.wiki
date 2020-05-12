@@ -1,3 +1,14 @@
+## OrangeRHM Version 4.4
+**Release Date: , Planned: 2020-05-31** <br>
+**Release URL: **
+
+### New Feature
+Engage with your organization colleagues through “<b> BUZZ  </b>”. 
+
+The Buzz module allows users to post their status, images, and videos. The post will be visible to all employees in the organization and they are able to like, dislike, comment, or share the post as well.
+
+
+
 ## OrangeRHM Version 4.3.5
 **Release Date: 2020-03-27, Planned: 2020-03-31** <br>
 **Release URL: https://sourceforge.net/projects/orangehrm/files/stable/4.3.5/**
