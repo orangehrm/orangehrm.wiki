@@ -6,7 +6,7 @@
 * <b> Buzz </b> available to all users. It creates a collaborative workspace, and increase engagement. 
    * Employees can share thoughts, pictures, and videos.
    * Employees can like, dislike, comment, and share others' posts. 
-   * Shows the upcoming work Anniversaries of the employees. 
+   * Shows the upcoming work anniversaries of the employees. 
    * Admin can delete the posts
    * Employees can view the most commented, liked posts.
 
