@@ -3,11 +3,12 @@
 **Release URL:**
 
 ### New Feature
-Engage with your organization colleagues through “<b> BUZZ  </b>”. 
-
-The Buzz module allows users to post their status, images, and videos. The post will be visible to all employees in the organization and they are able to like, dislike, comment, or share the post as well.
-
-
+* <b> Buzz </b> available to all users. It creates a collaborative workspace, and increase engagement. 
+   * Employees can share thoughts, pictures, and videos.
+   * Employees can like, dislike, comment, and share others' posts. 
+   * Shows the upcoming work Anniversaries of the employees. 
+   * Admin can delete the posts
+   * Employees can view the most commented, liked posts.
 
 ## OrangeRHM Version 4.3.5
 **Release Date: 2020-03-27, Planned: 2020-03-31** <br>
