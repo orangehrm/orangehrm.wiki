@@ -1,6 +1,6 @@
 ## OrangeRHM Version 4.4
 **Release Date: , Planned: 2020-05-31** <br>
-**Release URL:**
+**Release URL: https://sourceforge.net/projects/orangehrm/files/stable/4.4/**
 
 ### New Feature
 * <b> Buzz </b> available to all users. It creates a collaborative workspace, and increase engagement. 
