@@ -1,3 +1,17 @@
+## OrangeRHM Version 4.5
+
+**Release Date: 2020-08-27 <br>
+**Release URL: https://sourceforge.net/projects/orangehrm/files/stable/4.5/**
+
+### New Feature
+** <b> OrangeHRM Open Source Mobile App </b> Version 1.0 is released with the following features.
+   ** Employees to view their leave entitlement usage and leave details
+   ** Employees to apply for a leave
+   ** Supervisor/Admin to approve the leave and assign leave to their employees
+** OrangeHRM Help is added, This includes the articles on how to download and configure the orangehrm opensource mobile app
+** Mobile app is added as configuration for admin to enable/disable. 
+
+
 ## OrangeRHM Version 4.4
 **Release Date: 2020-05-15, Planned: 2020-05-31** <br>
 **Release URL: https://sourceforge.net/projects/orangehrm/files/stable/4.4/**
