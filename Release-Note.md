@@ -1,6 +1,6 @@
 ## OrangeRHM Version 4.5
 
-**Release Date: 2020-08-27 <br>
+**Release Date: 2020-08-27** <br>
 **Release URL: https://sourceforge.net/projects/orangehrm/files/stable/4.5/**
 
 ### New Feature
