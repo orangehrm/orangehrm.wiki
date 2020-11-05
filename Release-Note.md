@@ -1,3 +1,14 @@
+## OrangeRHM Version 4.6
+
+**Release Date: 2020-11-06** <br>
+**Release URL: To be release**
+
+### New Feature
+* Admin can create the language pack and translate the words to reflect in OrangeHRM System.
+   * Admin creates a new language package.
+   * Admin filter the words by the module to translate the words in those modules only.
+   * Admin exports the translated language pack to share with the OrangeHRM community.
+
 ## OrangeRHM Version 4.5
 
 **Release Date: 2020-08-27** <br>
