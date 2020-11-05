@@ -9,6 +9,9 @@
    * Admin filter the words by the module to translate the words in those modules only.
    * Admin exports the translated language pack to share with the OrangeHRM community.
 
+### Bug Fixes
+   * Code improvements to enhance the security of the application.
+
 ## OrangeRHM Version 4.5
 
 **Release Date: 2020-08-27** <br>
