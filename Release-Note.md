@@ -1,7 +1,7 @@
 ## OrangeRHM Version 4.6
 
 **Release Date: 2020-11-06** <br>
-**Release URL: To be released**
+**Release URL: https://sourceforge.net/projects/orangehrm/files/stable/4.6**
 
 ### New Feature
 * Admin can create the language pack and translate the words to reflect in OrangeHRM System.
