@@ -1,4 +1,12 @@
-## OrangeRHM Version 4.6
+## OrangeHRM Version 4.6.0.1
+
+**Release Date: 2020-12-14** <br>
+**Release URL: https://sourceforge.net/projects/orangehrm/files/stable/4.6.0.1/**
+
+### Bug Fixes
+* Security fix [CVE-2020-29437]
+
+## OrangeHRM Version 4.6
 
 **Release Date: 2020-11-06** <br>
 **Release URL: https://sourceforge.net/projects/orangehrm/files/stable/4.6/**
@@ -12,7 +20,7 @@
 ### Bug Fixes
    * Code improvements to enhance the security of the application.
 
-## OrangeRHM Version 4.5
+## OrangeHRM Version 4.5
 
 **Release Date: 2020-08-27** <br>
 **Release URL: https://sourceforge.net/projects/orangehrm/files/stable/4.5/**
@@ -26,7 +34,7 @@
 * Mobile app is added as configuration for admin to enable/disable. 
 
 
-## OrangeRHM Version 4.4
+## OrangeHRM Version 4.4
 **Release Date: 2020-05-15, Planned: 2020-05-31** <br>
 **Release URL: https://sourceforge.net/projects/orangehrm/files/stable/4.4/**
 
@@ -38,7 +46,7 @@
    * Admin can delete the posts
    * Employees can view the most commented, liked posts.
 
-## OrangeRHM Version 4.3.5
+## OrangeHRM Version 4.3.5
 **Release Date: 2020-03-27, Planned: 2020-03-31** <br>
 **Release URL: https://sourceforge.net/projects/orangehrm/files/stable/4.3.5/**
 
@@ -67,7 +75,7 @@
 * Compatibility with MariaDB 10.4.12
 * Compatibility with MySQL 5.7.29
 
-## OrangeRHM Version 4.3.4
+## OrangeHRM Version 4.3.4
 **Release Date: 2019-11-01, Planned: 2019-10-31** <br>
 **Release URL: https://sourceforge.net/projects/orangehrm/files/stable/4.3.4/**
 
@@ -91,7 +99,7 @@
 ### Bug Fixes
 * Code Improvements.
 
-## OrangeRHM Version 4.3.2
+## OrangeHRM Version 4.3.2
 **Release Date: 2019-06-30** <br>
 **Release URL: https://sourceforge.net/projects/orangehrm/files/stable/4.3.2/**
 
@@ -107,7 +115,7 @@
 ### Bug Fixes
 * Security fix [CVE-2019-12839]
 
-## OrangeRHM Version 4.3.1
+## OrangeHRM Version 4.3.1
 **Release Date: 2019-04-30** <br>
 **Release URL: https://sourceforge.net/projects/orangehrm/files/stable/4.3.1/**
 
@@ -123,7 +131,7 @@
 * French Add User not working <b> git Issue #452 </b>
 
 
-## OrangeRHM Version 4.3
+## OrangeHRM Version 4.3
 **Release Date: 2019-03-02** <br>
 **Release URL: https://sourceforge.net/projects/orangehrm/files/stable/4.3/**
 
@@ -135,7 +143,7 @@
 ### Bug Fixes
    * French Add User not working <b> git Issue #452 </b>
 
-## OrangeRHM Version 4.2.0.1
+## OrangeHRM Version 4.2.0.1
 **Release Date: 2018-11-05** <br>
 **Release URL: https://sourceforge.net/projects/orangehrm/files/stable/4.2.0.1**
 ### Bug Fixes
@@ -143,7 +151,7 @@
 ### New Features
 * Add SimpleXML modules to pre-requisites check
 
-## OrangeRHM Version 4.2
+## OrangeHRM Version 4.2
 **Release Date: 2018-10-31** <br>
 **Release URL: https://sourceforge.net/projects/orangehrm/files/stable/4.2**
 ### New Features
@@ -170,7 +178,7 @@
 * Resolved issue with relative paths running into an error in Windows & Apache
 * Resolved issue with supported environment version verification during installation
 
-## OrangeRHM Version 4.1.2
+## OrangeHRM Version 4.1.2
 **Release Date: 2018-08-31** <br>
 **Release URL: https://sourceforge.net/projects/orangehrm/files/stable/4.1.2**
 ### Features
