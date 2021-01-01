@@ -1,3 +1,14 @@
+## OrangeHRM Version 4.7
+
+**Release Date: 2021-01-04** <br>
+**Release URL: TBD**
+
+### New Feature
+* <b> OrangeHRM Open Source Mobile App </b> Version 2.0 is released with the following features.
+   * Employees to Punch In/Out the attendance records
+   * Employees to view their attendance records summary and details
+   * Admin / Supervisor to view their employees' attendance summary and details 
+
 ## OrangeHRM Version 4.6.0.1
 
 **Release Date: 2020-12-14** <br>
