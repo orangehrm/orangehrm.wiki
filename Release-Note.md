@@ -1,7 +1,7 @@
 ## OrangeHRM Version 4.7
 
 **Release Date: 2021-01-04** <br>
-**Release URL: TBD**
+**Release URL: https://sourceforge.net/projects/orangehrm/files/stable/4.7/**
 
 ### New Feature
 * <b> OrangeHRM Open Source Mobile App </b> Version 2.0 is released with the following features.
