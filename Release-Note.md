@@ -1,4 +1,4 @@
-## OrangeHRM Version 4.7
+## OrangeHRM Version 4.8
 
 **Release Date: 2021-03-19** <br>
 **Release URL: TBD**
