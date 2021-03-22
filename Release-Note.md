@@ -1,7 +1,7 @@
 ## OrangeHRM Version 4.8
 
 **Release Date: 2021-03-19** <br>
-**Release URL: TBD**
+**Release URL: https://sourceforge.net/projects/orangehrm/files/stable/4.8/**
 
 ### New Feature
 * Help portal integration: Employees and admin can access the user guide via the system.
