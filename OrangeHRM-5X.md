@@ -14,3 +14,4 @@ OrangeHRM 5.x will introduce newer technology stack
 * Vue 3 
 * Sass 
 * Support PHP 7.3/7.4 and 8.0 
+### Architecture
