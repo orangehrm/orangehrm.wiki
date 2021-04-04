@@ -9,4 +9,4 @@ OrangeHRM
 
 [[OrangeHRM-5X]]
   - [Introduction](OrangeHRM-5X#introduction)
-  - [Introduction](OrangeHRM-5X#introduction)
+  - [Architecture](OrangeHRM-5X#architecture)
