@@ -1,7 +1,8 @@
 OrangeHRM
   - [[Home]]
   - [[Development]]
-  - [[Getting-started]]
+  - [Getting Started]([Getting-started])
   - [[Release-Note]]
+  - [x](xx)
 
 [[OrangeHRM-5X]]
