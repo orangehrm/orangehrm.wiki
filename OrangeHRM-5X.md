@@ -17,4 +17,5 @@ OrangeHRM 5.x will introduce newer technology stack
 ### Architecture
 #### Backend architecture
 ![](./images/HRM5.xBE.png)
+
 #### Frontend architecture
