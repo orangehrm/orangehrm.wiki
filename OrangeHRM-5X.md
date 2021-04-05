@@ -16,5 +16,5 @@ OrangeHRM 5.x will introduce newer technology stack
 * Support PHP 7.3/7.4 and 8.0 
 ### Architecture
 #### Backend architecture
-
+![](./images/HRM5.xBE.png)
 #### Frontend architecture
