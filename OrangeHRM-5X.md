@@ -13,7 +13,7 @@ OrangeHRM 5.x will introduce newer technology stack
 * REST API's 
 * Vue 3 
 * Sass 
-* Support PHP 7.3/7.4 and 8.0 
+* Support PHP 7.4 and 8.0 
 ### Architecture
 #### Backend architecture
 ![](https://raw.githubusercontent.com/wiki/orangehrm/orangehrm/images/OHRM5.xBE.png)
