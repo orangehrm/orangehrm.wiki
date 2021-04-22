@@ -8,7 +8,7 @@ The current OrangeHRM version is based on the old technology stacks which as fol
 * Only support PHP7.3
 
 OrangeHRM 5.x will introduce newer technology stack
-* Symfony 5.x
+* Symfony 4.x
 * Doctrine 2.x
 * REST API's 
 * Vue 3 
