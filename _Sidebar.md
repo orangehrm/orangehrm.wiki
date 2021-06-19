@@ -11,4 +11,5 @@ OrangeHRM
   - [Introduction](OrangeHRM-5X#introduction)
   - [Architecture](OrangeHRM-5X#architecture)
   - [Development Guide](5.x-development-guide)
+  - [Advanced Guide](5.x-advanced-guide)
   - [Definition of Done](5.x-Definition-of-Done)
