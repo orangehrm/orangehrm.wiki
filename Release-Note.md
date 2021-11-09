@@ -1,3 +1,15 @@
+## OrangeHRM Version 4.9
+
+**Release Date: Planned: 2021-11-15** <br>
+**Release URL: TBD**
+
+### New Feature
+* Corporate Branding
+   * It allows admin to customize the OrangeHRM system with their organization's colors, company logo, and banners.
+   * Users who have purchased the addon will be able to use it without expiration upon upgrading with 4.9 system.
+* Environment Compatability with Maria DB 10.6
+
+
 ## OrangeHRM Version 4.8
 
 **Release Date: 2021-03-19** <br>
