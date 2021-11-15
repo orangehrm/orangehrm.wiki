@@ -1,7 +1,7 @@
 ## OrangeHRM Version 4.9
 
-**Release Date: Planned: 2021-11-15** <br>
-**Release URL: TBD**
+**Release Date: 2021-11-15** <br>
+**Release URL: https://sourceforge.net/projects/orangehrm/files/stable/4.9/**
 
 ### New Feature
 * Corporate Branding
