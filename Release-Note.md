@@ -1,3 +1,26 @@
+## OrangeHRM Version 5.0-beta
+
+**Release Date: ** <br>
+**Release URL: *
+
+### New Feature
+*Introduce newer technology stack
+   * Symfony 4.x
+   * Doctrine 2.x
+   * REST API's
+   * Vue 3
+   * Sass
+* Support with PHP 7.4 & 8.0 
+* Availability of following modules as per 4.9 feature scope
+   * Admin 
+   * PIM 
+   * Leave
+
+* Features that will be released in 5.0 in Admin,PIM & Leave module
+  * Language support & Social media authentication 
+  * PIM - Report supporting custom fields.
+
+
 ## OrangeHRM Version 4.9
 
 **Release Date: 2021-11-15** <br>
