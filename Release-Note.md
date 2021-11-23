@@ -5,7 +5,7 @@
 
 ### New Feature
 * Upgrade the technology stack
-   * Symfony 4.x
+   * Symfony 5.x
    * Doctrine 2.x
    * REST API's
    * Vue 3
