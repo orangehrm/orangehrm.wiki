@@ -16,7 +16,7 @@
    * PIM 
    * Leave
 
-* Features that will be released in 5.0 in Admin,PIM & Leave module
+* Features that will be released in 5.0 in Admin, & PIM
   * Localization, Language support, & Social media authentication 
   * PIM - Report, Custom fields data availability in the report.
 
