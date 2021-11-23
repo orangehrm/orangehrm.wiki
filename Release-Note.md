@@ -4,7 +4,7 @@
 **Release URL: *
 
 ### New Feature
-* Introduce newer technology stack
+* Upgrade the technology stack
    * Symfony 4.x
    * Doctrine 2.x
    * REST API's
