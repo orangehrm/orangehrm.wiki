@@ -18,7 +18,7 @@
 
 * Features that will be released in 5.0 in Admin,PIM & Leave module
   * Localization, Language support, & Social media authentication 
-  * PIM - Report supporting custom fields.
+  * PIM - Report, Custom fields data availability in the report.
 
 
 ## OrangeHRM Version 4.9
