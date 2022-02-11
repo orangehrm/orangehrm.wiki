@@ -1,7 +1,7 @@
 ## OrangeHRM Version 5.0-beta
 
-**Release Date: ** <br>
-**Release URL: *
+**Release Date: ** 2021-11-25 </br>
+**Release URL: https://sourceforge.net/projects/orangehrm/files/development/5.0-beta/orangehrm-5.0-beta.zip/download **
 
 ### New Feature
 * Upgrade the technology stack
