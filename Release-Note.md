@@ -1,3 +1,12 @@
+## OrangeHRM Version 4.10
+
+**Release Date: 2022-02-11** <br>
+**Release URL: https://sourceforge.net/projects/orangehrm/files/stable/4.10/**
+
+### New Feature
+* PHP 7.4 Support
+
+
 ## OrangeHRM Version 5.0-beta
 
 **Release Date: ** 2021-11-25 <br>
