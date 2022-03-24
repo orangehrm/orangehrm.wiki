@@ -1,3 +1,14 @@
+## OrangeHRM Version 4.10.1
+
+**Release Date: 2022-03-24** <br>
+**Release URL: TBA**
+
+### Bug Fixes
+* <b> Security Fixes.
+   * https://github.com/orangehrm/orangehrm/issues/1176
+   * https://github.com/orangehrm/orangehrm/issues/1173
+   * https://github.com/orangehrm/orangehrm/issues/1044
+
 ## OrangeHRM Version 4.10
 
 **Release Date: 2022-02-11** <br>
