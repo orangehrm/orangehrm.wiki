@@ -5,9 +5,9 @@
 
 ### Bug Fixes
 * <b> Security Fixes.
-   * #1176
-   * #1173
-   * #1044
+   * https://github.com/orangehrm/orangehrm/issues/1176
+   * https://github.com/orangehrm/orangehrm/issues/1173
+   * https://github.com/orangehrm/orangehrm/issues/1044
 
 ## OrangeHRM Version 4.10
 
