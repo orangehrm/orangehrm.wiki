@@ -1,7 +1,20 @@
+## OrangeHRM Version 5.0
+
+**Release Date: 2022-05-01** <br>
+**Release URL: https://sourceforge.net/projects/orangehrm/files/stable/5.0/orangehrm-5.0.zip/download**
+
+### New Features
+* Technology stack upgrade (Symfony 5.x, Doctrine 2.x, Vue 3, REST APIs & SaaS) 
+   * Supports Admin, PIM, Leave, Time, Attendance, and Maintenance modules.
+* New UI/UX in compliance with the Orange eXperience Design (OXD) Standards
+* PHP 7.4 to 8.1 Support.
+* Convenient web installer and upgrader to get started seamlessly
+
+
 ## OrangeHRM Version 4.10.1
 
 **Release Date: 2022-03-24** <br>
-**Release URL: TBA**
+**Release URL: https://sourceforge.net/projects/orangehrm/files/stable/4.10.1/orangehrm-4.10.1.zip/download**
 
 ### Bug Fixes
 * <b> Security Fixes.
