@@ -10,4 +10,4 @@
 | Functional Tests | - |  Cypress 7.4  |
 | PHP Coding standard | Mixed |  PSR-12  |
 | FE Code formatter | Mixed |  Prettier |
-| Scalability | monolithic   |  Microservice REST API |
+| Scalability | Monolithic   |  Microservice REST API |
