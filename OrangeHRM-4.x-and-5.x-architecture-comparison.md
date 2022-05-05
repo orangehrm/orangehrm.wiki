@@ -1,4 +1,4 @@
-| Fetures  | OrangeHRM 4.x  | OrangeHRM 5.x  |
+| Features  | OrangeHRM 4.x  | OrangeHRM 5.x  |
 |---|---|---|
 | Scalability | Monolithic   |  Microservice REST API |
 | PHP Compatibility  |  PHP 7.0 >= and <= PHP7.4 |  PHP 7.4 >= and <= PHP 8.1 |
