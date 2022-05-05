@@ -7,6 +7,8 @@
 | Symfony Version | 1.4 |  5.4 |
 | Doctrine Version | 1.x |  2.10 |
 | Frontend architecture | Jquery + php templates |  Vue3 OXD components + Rest API |
+| UI | Desktop Only |  Responsive( Mobile first)  |
+| a11y | No |  Yes  |
 | PHP Unit Tests | phpunit 5.7 |  phpunit 9.5  |
 | Functional Tests | - |  Cypress 7.4  |
 | PHP Coding standard | Mixed |  PSR-12  |
