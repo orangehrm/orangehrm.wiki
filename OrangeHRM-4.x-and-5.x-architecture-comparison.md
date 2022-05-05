@@ -1,4 +1,4 @@
-| Fetures  | OrangeHRM 4.x  | OrangeHRM5x  |
+| Fetures  | OrangeHRM 4.x  | OrangeHRM 5.x  |
 |---|---|---|
 | PHP Compatibility  |  PHP 7.0 >= and <= PHP7.4 |  PHP 7.4 >= and <= PHP 8.1 |
 | Mysql  Compatibility | Mysql >= 5.x  |  Mysql >= 5.x and  Mysql <= 8.x  |
