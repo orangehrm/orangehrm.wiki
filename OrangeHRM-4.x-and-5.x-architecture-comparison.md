@@ -1,5 +1,6 @@
 | Fetures  | OrangeHRM 4.x  | OrangeHRM 5.x  |
 |---|---|---|
+| Scalability | Monolithic   |  Microservice REST API |
 | PHP Compatibility  |  PHP 7.0 >= and <= PHP7.4 |  PHP 7.4 >= and <= PHP 8.1 |
 | Mysql  Compatibility | Mysql >= 5.x  |  Mysql >= 5.x and  Mysql <= 8.x  |
 | MariaDB  Compatibility | MariaDB >= 10.1 and  MariaDB <= 10.5 |  MariaDB >= 10.1 and  MariaDB <= 10.7 |
@@ -10,4 +11,3 @@
 | Functional Tests | - |  Cypress 7.4  |
 | PHP Coding standard | Mixed |  PSR-12  |
 | FE Code formatter | Mixed |  Prettier |
-| Scalability | Monolithic   |  Microservice REST API |
