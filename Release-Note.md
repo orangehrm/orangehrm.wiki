@@ -6,11 +6,11 @@
 ### New Features
 * Technology stack upgrade and New UI/UX compliance with Orange eXperience Design (OXD) Standards upgraded for  
    * Performance, Recruitment, Date format support, Corporate Branding, and Corporate Directory
-* <b> Environment Support
+* <b> Environment Support </b>
    * PHP 7.4 - 8.1
    * MySQL 5.5 - 5.7
    * MariaDB 5.5 - 10.8
-* <b> git issue fixes
+* <b> git issue fixes </b>
    * https://github.com/orangehrm/orangehrm/issues/1344
    * https://github.com/orangehrm/orangehrm/issues/1299
    * https://github.com/orangehrm/orangehrm/issues/1305
