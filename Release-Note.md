@@ -15,6 +15,9 @@
    * https://github.com/orangehrm/orangehrm/issues/1299
    * https://github.com/orangehrm/orangehrm/issues/1305
 
+* Users are required to configure their corporate branding once they upgraded from 4.x instance to 5.1 version. 
+
+
 ## OrangeHRM Version 5.0
 
 **Release Date: 2022-05-01** <br>
