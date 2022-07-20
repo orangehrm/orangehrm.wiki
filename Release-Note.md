@@ -1,3 +1,20 @@
+## OrangeHRM Version 5.1
+
+**Release Date: TBA** <br>
+**Release URL: TBA*
+
+### New Features
+* Updated the following modules in 5.1 which were available in 4.x
+   * Performance, Recruitment, Date format support, Corporate Branding, and Corporate Directory
+* <b> Environment Support
+   * PHP 7.4 - 8.1
+   * MySQL 5.5 - 5.7
+   * MariaDB 5.5 - 10.8
+* <b> git issue fixes
+   * https://github.com/orangehrm/orangehrm/issues/1344
+   * https://github.com/orangehrm/orangehrm/issues/1299
+   * https://github.com/orangehrm/orangehrm/issues/1305
+
 ## OrangeHRM Version 5.0
 
 **Release Date: 2022-05-01** <br>
