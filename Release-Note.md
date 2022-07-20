@@ -1,7 +1,7 @@
 ## OrangeHRM Version 5.1
 
 **Release Date: TBA** <br>
-**Release URL: TBA*
+**Release URL: TBA**
 
 ### New Features
 * Updated the following modules in 5.1 which were available in 4.x
