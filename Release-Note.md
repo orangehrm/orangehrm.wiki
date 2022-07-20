@@ -4,7 +4,7 @@
 **Release URL: TBA**
 
 ### New Features
-* Updated the following modules in 5.1 which were available in 4.x
+* Technology stack upgrade and New UI/UX compliance with Orange eXperience Design (OXD) Standards upgraded for  
    * Performance, Recruitment, Date format support, Corporate Branding, and Corporate Directory
 * <b> Environment Support
    * PHP 7.4 - 8.1
