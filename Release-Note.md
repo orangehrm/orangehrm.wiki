@@ -11,7 +11,7 @@
    * MySQL 5.5 - 5.7
    * MariaDB 5.5 - 10.8
 * <b> git issue fixes </b>
-   * https://github.com/orangehrm/orangehrm/issues/1344
+   * https://github.com/orangehrm/orangehrm/issues/1272
    * https://github.com/orangehrm/orangehrm/issues/1299
    * https://github.com/orangehrm/orangehrm/issues/1305
 
