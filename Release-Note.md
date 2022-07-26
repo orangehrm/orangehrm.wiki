@@ -1,7 +1,7 @@
 ## OrangeHRM Version 5.1
 
 **Release Date: 2022-07-25** <br>
-**Release URL: (https://sourceforge.net/projects/orangehrm/files/stable/5.1/orangehrm-5.1.zip/download)**
+**Release URL: https://sourceforge.net/projects/orangehrm/files/stable/5.1/orangehrm-5.1.zip/download**
 
 ### New Features
 * Technology stack upgrade and New UI/UX compliance with Orange eXperience Design (OXD) Standards upgraded for  
