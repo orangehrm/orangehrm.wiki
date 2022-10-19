@@ -11,7 +11,7 @@
 * <b> Environment Support </b>
    * PHP 7.4 - 8.1
    * MySQL 5.5 - 5.7
-   * MariaDB 5.5 - 10.8
+   * MariaDB 5.5 - 10.9
 * <b> git issue fixes </b>
    * https://github.com/orangehrm/orangehrm/issues/1459
    * https://github.com/orangehrm/orangehrm/issues/1457
