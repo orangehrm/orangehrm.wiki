@@ -1,3 +1,23 @@
+## OrangeHRM Version 5.2
+**Release Date: 2022-10-19** <br>
+**Release URL: https://sourceforge.net/projects/orangehrm/files/stable/5.2/orangehrm-5.2.zip/download**
+
+### New Features
+* Technology stack upgrade and New UI/UX compliance with Orange eXperience Design (OXD) Standards upgraded for;
+   * Dashboard
+   * Data Encryption support
+   * Custom Language Packages
+   * LDAP 
+* <b> Environment Support </b>
+   * PHP 7.4 - 8.1
+   * MySQL 5.5 - 5.7
+   * MariaDB 5.5 - 10.8
+* <b> git issue fixes </b>
+   * https://github.com/orangehrm/orangehrm/issues/1459
+   * https://github.com/orangehrm/orangehrm/issues/1457
+   * https://github.com/orangehrm/orangehrm/issues/1451
+
+
 ## OrangeHRM Version 5.1
 
 **Release Date: 2022-07-25** <br>
