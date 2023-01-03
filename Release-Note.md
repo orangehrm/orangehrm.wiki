@@ -1,3 +1,24 @@
+## OrangeHRM Version 5.3
+**Release Date: 2022-12-28** <br>
+**Release URL: https://sourceforge.net/projects/orangehrm/files/stable/5.3/orangehrm-5.3.zip/download**
+
+### New Features
+* Buzz Module
+   * Allow employees to share thoughts, pictures, and videos within the organization
+   * The employees can engage with posts by liking, commenting, or sharing
+   * Display upcoming work anniversaries of the employees
+
+* <b> Environment Support </b>
+   * PHP  7.4 to 8.2
+   * MariaDB  5.5 to 10.10
+   * MySQL  5.5 to 8.0
+
+* <b> git issue fixes </b> 
+   * https://github.com/orangehrm/orangehrm/issues/1471
+   * https://github.com/orangehrm/orangehrm/issues/1500
+   * https://github.com/orangehrm/orangehrm/issues/1517
+
+
 ## OrangeHRM Version 5.2
 **Release Date: 2022-10-19** <br>
 **Release URL: https://sourceforge.net/projects/orangehrm/files/stable/5.2/orangehrm-5.2.zip/download**
