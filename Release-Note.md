@@ -1,3 +1,28 @@
+## OrangeHRM Version 5.4
+**Release Date: 2023-04-30** <br>
+**Release URL: https://sourceforge.net/projects/orangehrm/files/stable/5.4/orangehrm-5.4.zip/download**
+
+### New Feature
+
+- Mobile Compatibility
+  - Allowing OrangeHRM Starter 5x users to access and utilize the system through OrangeHRM Open Source mobile app
+- Help Portal Integration
+  - OrangeHRM Starter 5x users can now easily access Starter Help Portal via the application.
+- OAuth 2.0 support
+  - Allowing secure and standardized authorization for third-party integrations, ensuring smooth and secure data exchange between OrangeHRM and other applications.
+- Password Policy Enforcement
+  - Enables admins to configure password policies for users and automatically enforce those policies whenever a user creates a new password.
+- **Environment Support**
+  - PHP - 7.4 to 8.2
+  - MariaDB - 5.5 to 10.11
+  - MySQL - 5.5 to 8.0
+
+### Bug Fixes
+- https://github.com/orangehrm/orangehrm/issues/1622
+- https://github.com/orangehrm/orangehrm/issues/1584
+- https://github.com/orangehrm/orangehrm/issues/1583
+
+
 ## OrangeHRM Version 5.3
 **Release Date: 2022-12-28** <br>
 **Release URL: https://sourceforge.net/projects/orangehrm/files/stable/5.3/orangehrm-5.3.zip/download**
@@ -94,8 +119,8 @@
 
 ## OrangeHRM Version 5.0-beta
 
-**Release Date: ** 2021-11-25 <br>
-**Release URL: https://sourceforge.net/projects/orangehrm/files/development/5.0-beta/orangehrm-5.0-beta.zip/download **
+**Release Date: 2021-11-25** <br>
+**Release URL: https://sourceforge.net/projects/orangehrm/files/development/5.0-beta/orangehrm-5.0-beta.zip/download**
 
 ### New Feature
 * Upgrade the technology stack
