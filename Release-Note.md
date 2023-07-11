@@ -1,3 +1,22 @@
+## OrangeHRM Version 5.5
+**Release Date: 2023-07-07** <br>
+**Release URL: https://sourceforge.net/projects/orangehrm/files/stable/5.5/orangehrm-5.5.zip/download**
+
+### New Feature
+
+- Claim Module
+  - Allowing OrangeHRM Opensource 5x users to create and manage Claims
+- Supported Environments
+  - PHP - 7.4 to 8.2
+  - MariaDB - 5.5 to 10.11
+  - MySQL - 5.5 to 8.0
+
+### Bug Fixes
+- https://github.com/orangehrm/orangehrm/issues/1684
+- https://github.com/orangehrm/orangehrm/issues/1698
+- https://github.com/orangehrm/orangehrm/issues/1665
+
+
 ## OrangeHRM Version 5.4
 **Release Date: 2023-04-30** <br>
 **Release URL: https://sourceforge.net/projects/orangehrm/files/stable/5.4/orangehrm-5.4.zip/download**
