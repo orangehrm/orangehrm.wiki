@@ -1,4 +1,4 @@
-# Welcome to the orangehrm wiki
+# Welcome to the OrangeHRM wiki
 ![](https://www.orangehrm.com/images/MainLogo.png)
 
 ## What is OrangeHRM ?
