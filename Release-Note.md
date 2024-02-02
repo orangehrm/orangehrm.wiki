@@ -1,6 +1,6 @@
 ## OrangeHRM Version 5.6
 **Release Date: 2024-01-28** <br>
-**Release URL: https://sourceforge.net/projects/orangehrm/files/stable/5.6/orangehrm-5.6.zip/download
+**Release URL: https://sourceforge.net/projects/orangehrm/files/stable/5.6/orangehrm-5.6.zip/download**
 
 ##  New & Changed Features
 
