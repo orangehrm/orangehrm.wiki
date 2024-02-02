@@ -1,3 +1,22 @@
+## OrangeHRM Version 5.6
+**Release Date: 2024-01-28** <br>
+**Release URL: https://sourceforge.net/projects/orangehrm/files/stable/5.6/orangehrm-5.6.zip/download
+
+##  New & Changed Features
+
+- Social Media Authentication
+  - Allowing OrangeHRM Starter users to create and manage alternative logins using different OpenID Connect providers such as Google.
+- License Upgrade to GPLv3
+  - Product License upgrade to GNU General Public License v3.0
+- Supported Environments
+  - PHP - 7.4 to 8.3
+  - MariaDB - 5.5 to 11.2
+  - MySQL - 5.5 to 8.2
+
+## Bug Fixes
+- https://github.com/orangehrm/orangehrm/issues/1731
+
+
 ## OrangeHRM Version 5.5
 **Release Date: 2023-07-07** <br>
 **Release URL: https://sourceforge.net/projects/orangehrm/files/stable/5.5/orangehrm-5.5.zip/download**
