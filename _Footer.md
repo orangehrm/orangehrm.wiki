@@ -1,1 +1,0 @@
-Please use https://forum.orangehrm.com/ for discussions.
