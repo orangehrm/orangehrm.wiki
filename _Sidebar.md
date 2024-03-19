@@ -13,3 +13,4 @@ OrangeHRM
   - [Development Guide](5.x-development-guide)
   - [Advanced Guide](5.x-advanced-guide)
   - [Definition of Done](5.x-Definition-of-Done)
+  - [Security](5.x-Security)
