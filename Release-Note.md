@@ -1,3 +1,24 @@
+## OrangeHRM Version 5.6.1
+**Release Date: 2024-03-27** <br>
+**Release URL: https://sourceforge.net/projects/orangehrm/files/stable/5.6.1/orangehrm-5.6.1.zip/download**
+
+## Changes
+
+- Security
+  - Update BE and FE libraries to latest minor versions
+  - Sanitize SVG uploads in Corporate Branding
+  - Password strength validation in CLI installer
+  - Update Docker PHP image
+- Supported Environments
+  - PHP - 7.4 to 8.3
+  - MariaDB - 5.5 to 11.3
+  - MySQL - 5.5 to 8.3
+
+## Bug Fixes
+
+- https://github.com/orangehrm/orangehrm/issues/1817 (Support ONLY_FULL_GROUP_BY sql_mode throughout the application)
+- https://github.com/orangehrm/orangehrm/issues/1780 (Handle PHP timeout on Windows environments)
+
 ## OrangeHRM Version 5.6
 **Release Date: 2024-01-28** <br>
 **Release URL: https://sourceforge.net/projects/orangehrm/files/stable/5.6/orangehrm-5.6.zip/download**
