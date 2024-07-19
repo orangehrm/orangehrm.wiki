@@ -12,6 +12,7 @@
   - MySQL - 5.5 to 8.4
 
 ## Bug Fixes
+- Several API defects fixed
 - https://github.com/orangehrm/orangehrm/issues/1853 (installation failure on MySQL 8.4)
 
 ## OrangeHRM Version 5.6.1
