@@ -1,3 +1,19 @@
+## OrangeHRM Version 5.7
+**Release Date: 2024-07-19** <br>
+**Release URL: https://sourceforge.net/projects/orangehrm/files/stable/5.7/orangehrm-5.7.zip/download**
+
+## New & Changed Features
+
+- Language Package Import
+  - Allowing OrangeHRM Starter users to import translations via XLIFF files
+- Supported Environments
+  - PHP - 7.4 to 8.3
+  - MariaDB - 5.5 to 11.4
+  - MySQL - 5.5 to 8.4
+
+## Bug Fixes
+- https://github.com/orangehrm/orangehrm/issues/1853 (installation failure on MySQL 8.4)
+
 ## OrangeHRM Version 5.6.1
 **Release Date: 2024-03-27** <br>
 **Release URL: https://sourceforge.net/projects/orangehrm/files/stable/5.6.1/orangehrm-5.6.1.zip/download**
