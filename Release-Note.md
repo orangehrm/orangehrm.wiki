@@ -1,3 +1,18 @@
+## OrangeHRM Version 5.8
+**Release Date: 2025-11-20** <br>
+**Release URL: https://sourceforge.net/projects/orangehrm/files/stable/5.8/orangehrm-5.8.zip/download**
+
+## New & Changed Features
+
+- Supported Environments
+  - PHP - 7.4 to 8.4
+  - MariaDB - 5.5 to 12.0
+  - MySQL - 5.5 to 9.4
+
+## Bug Fixes
+- Security improvements
+
+
 ## OrangeHRM Version 5.7
 **Release Date: 2024-07-19** <br>
 **Release URL: https://sourceforge.net/projects/orangehrm/files/stable/5.7/orangehrm-5.7.zip/download**
