@@ -1,3 +1,21 @@
+## OrangeHRM Version 5.9
+**Release Date: 2026-06-28** <br>
+**Release URL: https://sourceforge.net/projects/orangehrm/files/stable/5.9/orangehrm-5.9.zip/download**
+
+##  New & Changed Features
+
+- Workspace Notifications
+  - Allowing OrangeHRM Starter users to receive OrangeHRM notifications in Slack and Google Chat
+
+## Bug Fixes
+- Security improvements
+
+##  Supported Environments
+
+- PHP - 7.4 to 8.5
+- MariaDB - 5.5 to 12.0
+- MySQL - 5.5 to 9.4
+
 ## OrangeHRM Version 5.8.1
 **Release Date: 2026-04-06** <br>
 **Release URL: https://sourceforge.net/projects/orangehrm/files/stable/5.8.1/orangehrm-5.8.1.zip/download**
