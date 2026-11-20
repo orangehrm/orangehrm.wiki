@@ -1,31 +1,58 @@
-## OrangeHRM Version 5.9
-**Release Date: 2026-06-28** <br>
-**Release URL: https://sourceforge.net/projects/orangehrm/files/stable/5.9/orangehrm-5.9.zip/download**
+## OrangeHRM Version 5.9.1
+**Release Date:** 2026-11-20 <br>
+**Release URL:** https://sourceforge.net/projects/orangehrm/files/stable/5.9.1/orangehrm-5.9.1.zip/download
 
-##  New & Changed Features
+###  Changed Features
 
-- Workspace Notifications
-  - Allowing OrangeHRM Starter users to receive OrangeHRM notifications in Slack and Google Chat
+- Password Reset
+    - The Application URL is now should set during installation and upgrade (web installer, CLI installer and upgrader)
+    - Password reset emails are sent only after the Application URL is set. If it was not set during installation or upgrade, set it (OrangeHRM 5.9.1 or later) with `php bin/console orangehrm:set-base-url <url>`
+- Social Media Authentication (OpenID Connect)
+    - New per-provider options: "Require Verified Email" and "Require Consistent User Details" (on for new providers, off for existing providers). Enable them on existing providers and test sign-in
+    - Improved sign-in error messages
 
-## Bug Fixes
+### Bug Fixes
 - Security improvements
 
-##  Supported Environments
+###  Supported Environments
 
 - PHP - 7.4 to 8.5
 - MariaDB - 5.5 to 12.0
 - MySQL - 5.5 to 9.4
 
+
+***
+
+## OrangeHRM Version 5.9
+**Release Date: 2026-06-28** <br>
+**Release URL: https://sourceforge.net/projects/orangehrm/files/stable/5.9/orangehrm-5.9.zip/download**
+
+###  New & Changed Features
+
+- Workspace Notifications
+  - Allowing OrangeHRM Starter users to receive OrangeHRM notifications in Slack and Google Chat
+
+### Bug Fixes
+- Security improvements
+
+### Supported Environments
+
+- PHP - 7.4 to 8.5
+- MariaDB - 5.5 to 12.0
+- MySQL - 5.5 to 9.4
+
+***
+
 ## OrangeHRM Version 5.8.1
 **Release Date: 2026-04-06** <br>
 **Release URL: https://sourceforge.net/projects/orangehrm/files/stable/5.8.1/orangehrm-5.8.1.zip/download**
 
-## Supported Environments
+### Supported Environments
   - PHP - 7.4 to 8.4
   - MariaDB - 5.5 to 12.0
   - MySQL - 5.5 to 9.4
 
-## Bug Fixes
+### Bug Fixes
 - Security improvements
   - CVE-2026-39345
   - CVE-2026-39346
@@ -38,12 +65,12 @@
 **Release Date: 2025-11-20** <br>
 **Release URL: https://sourceforge.net/projects/orangehrm/files/stable/5.8/orangehrm-5.8.zip/download**
 
-## Supported Environments
+### Supported Environments
   - PHP - 7.4 to 8.4
   - MariaDB - 5.5 to 12.0
   - MySQL - 5.5 to 9.4
 
-## Bug Fixes
+### Bug Fixes
 - Security improvements
   - CVE-2025-66224
   - CVE-2025-66225
